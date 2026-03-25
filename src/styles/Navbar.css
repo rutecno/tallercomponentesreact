@@ -1,0 +1,27 @@
+.navbar-container {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.navbar-dropdown:hover .w3-dropdown-content {
+  display: block;
+}
+
+.navbar-mobile {
+  display: none;
+}
+
+.navbar-mobile.w3-show {
+  display: block;
+}
+
+@media (max-width: 992px) {
+  .navbar-mobile {
+    display: none;
+  }
+}

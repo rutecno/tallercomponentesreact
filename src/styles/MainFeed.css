@@ -1,0 +1,13 @@
+.main-feed {
+  margin-top: 0;
+}
+
+.main-feed > div {
+  margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+  .main-feed {
+    width: 100% !important;
+  }
+}
